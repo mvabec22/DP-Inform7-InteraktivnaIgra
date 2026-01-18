@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Skein rootNode="node-1">
+  <generator>Windows Inform 10.1.2</generator>
+  <item nodeId="node-1">
+    <command xml:space="preserve">Deserted Island Escape</command>
+    <result xml:space="preserve">You find yourself on a sun-drenched tropical beach, the golden sand warm beneath your feet.&#x000A;&#x000A;Deserted Island Escape&#x000A;An Interactive Fiction by Marin Vabec&#x000A;Release 1 / Serial number 260119 / Inform 7 v10.1.2 / D&#x000A;&#x000A;Beach&#x000A; Palm trees sway gently in the ocean breeze, and the rhythmic sound of waves lapping against the shore fills the air. Broken pieces of your boat litter the sand - a reminder of the storm that left you and your friend stranded here. Your friend lies nearby, injured and weak, groaning softly. Seashells and driftwood are scattered across the beach, and the endless blue sea stretches out to the horizon, teasing both danger and escape.&#x000A;&#x000A;You can see some sand, a compass, a shovel and a friend here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-2"/>
+      <child nodeId="node-39"/>
+      <child nodeId="node-55"/>
+      <child nodeId="node-47"/>
+      <child nodeId="node-52"/>
+      <child nodeId="node-35"/>
+      <child nodeId="node-32"/>
+      <child nodeId="node-11"/>
+      <child nodeId="node-15"/>
+    </children>
+  </item>
+  <item nodeId="node-2">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-3"/>
+      <child nodeId="node-62"/>
+      <child nodeId="node-8"/>
+    </children>
+  </item>
+  <item nodeId="node-3">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">Jungle&#x000A;Thick, tangled foliage surrounds you, with towering trees and twisting vines creating a dense, shadowy canopy. The air is humid and filled with the sounds of chirping birds and rustling leaves. Ahead, a mischievous monkey sits across the path, blocking your way, eyeing you curiously as if daring you to approach.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-4"/>
+    </children>
+  </item>
+  <item nodeId="node-4">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">Cave&#x000A;You step into a dim, eerie cave, where jagged rocks form natural walls and shadows twist in the flickering light. The air is thick with the scent of herbs and incense, and strange symbols are etched into the stone. In the corner, a small fire crackles, casting a warm glow over shelves cluttered with odd trinkets, jars, and ancient tomes. The witch herself watches you intently, her eyes sharp and calculating, clearly interested in whatever you might be carrying. A worn diary lies open nearby, its pages filled with cryptic notes and secrets waiting to be discovered.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-5"/>
+    </children>
+  </item>
+  <item nodeId="node-5">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">Stream&#x000A;A clear, bubbling stream winds through the area, its cool water sparkling in the sunlight. Smooth stones line the banks, and the gentle trickle of water soothes the surrounding shrubbery. Nearby, ripe berries grow along the edge, and the stream offers a refreshing drink for anyone in need.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-6"/>
+    </children>
+  </item>
+  <item nodeId="node-6">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Stranded pirate ship&#x000A;You approach a stranded pirate ship, its wooden hull splintered and weathered from years of neglect. Torn sails flap in the wind, and barnacles cling to the rotting timbers. Inside, the smell of salt and decay is strong, and scattered debris crunches under every step. Standing on the deck, a ghostly figure of the pirate captain glares at you with a furious, otherworldly intensity, his hollow eyes burning with anger as if daring you to touch anything on his ship. A locked chest sits ominously near the helm, its contents hidden, while stray wooden planks and remnants of past adventures litter the ship like forgotten memories.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-7"/>
+    </children>
+  </item>
+  <item nodeId="node-7">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">Beach&#x000A; Palm trees sway gently in the ocean breeze, and the rhythmic sound of waves lapping against the shore fills the air. Broken pieces of your boat litter the sand - a reminder of the storm that left you and your friend stranded here. Your friend lies nearby, injured and weak, groaning softly. Seashells and driftwood are scattered across the beach, and the endless blue sea stretches out to the horizon, teasing both danger and escape.&#x000A;&#x000A;You can see some sand, a compass and a shovel here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-62">
+    <command xml:space="preserve">take bottle</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-63"/>
+    </children>
+  </item>
+  <item nodeId="node-63">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-64"/>
+    </children>
+  </item>
+  <item nodeId="node-64">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-65"/>
+    </children>
+  </item>
+  <item nodeId="node-65">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-66"/>
+    </children>
+  </item>
+  <item nodeId="node-66">
+    <command xml:space="preserve">take berries</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-67"/>
+    </children>
+  </item>
+  <item nodeId="node-67">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-68"/>
+    </children>
+  </item>
+  <item nodeId="node-68">
+    <command xml:space="preserve">give witch berries</command>
+    <result xml:space="preserve">The witch takes the berries. She turns to her cauldron, throws the berries in and starts mixing with a big stick. After a moment, she grabs a bottle, and scoops some of the liquid in the cauldron. She carefuly hands you the potion. "Here", she says calmly, "this should help your friend."&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-69"/>
+      <child nodeId="node-78"/>
+    </children>
+  </item>
+  <item nodeId="node-69">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">You can't go that way.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-70"/>
+    </children>
+  </item>
+  <item nodeId="node-70">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-71"/>
+    </children>
+  </item>
+  <item nodeId="node-71">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-72"/>
+    </children>
+  </item>
+  <item nodeId="node-72">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Stranded pirate ship&#x000A;You approach a stranded pirate ship, its wooden hull splintered and weathered from years of neglect. Torn sails flap in the wind, and barnacles cling to the rotting timbers. Inside, the smell of salt and decay is strong, and scattered debris crunches under every step. Standing on the deck, a ghostly figure of the pirate captain glares at you with a furious, otherworldly intensity, his hollow eyes burning with anger as if daring you to touch anything on his ship. A locked chest sits ominously near the helm, its contents hidden, while stray wooden planks and remnants of past adventures litter the ship like forgotten memories.&#x000A;&#x000A;You can see some wooden planks, some chest (closed) and a Ghost Pirate Captain here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-73"/>
+    </children>
+  </item>
+  <item nodeId="node-73">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-74"/>
+    </children>
+  </item>
+  <item nodeId="node-74">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Beach&#x000A; Palm trees sway gently in the ocean breeze, and the rhythmic sound of waves lapping against the shore fills the air. Broken pieces of your boat litter the sand - a reminder of the storm that left you and your friend stranded here. Your friend lies nearby, injured and weak, groaning softly. Seashells and driftwood are scattered across the beach, and the endless blue sea stretches out to the horizon, teasing both danger and escape.&#x000A;&#x000A;You can see some sand, a compass, a shovel and a friend here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-75"/>
+    </children>
+  </item>
+  <item nodeId="node-75">
+    <command xml:space="preserve">give friend potion</command>
+    <result xml:space="preserve">The friend doesn't seem interested.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-76"/>
+    </children>
+  </item>
+  <item nodeId="node-76">
+    <command xml:space="preserve">give friend the glowing red potion</command>
+    <result xml:space="preserve">The friend doesn't seem interested.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-77"/>
+    </children>
+  </item>
+  <item nodeId="node-77">
+    <command xml:space="preserve">give friend glowing red potion</command>
+    <result xml:space="preserve">The friend doesn't seem interested.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-78">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-79"/>
+    </children>
+  </item>
+  <item nodeId="node-79">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-80"/>
+    </children>
+  </item>
+  <item nodeId="node-80">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-81"/>
+    </children>
+  </item>
+  <item nodeId="node-81">
+    <command xml:space="preserve">give friend potion</command>
+    <result xml:space="preserve">Your friend drinks the glowing red potion. His strength returns, and he seems revitalized! Time no longer works against him.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-8">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">Beach&#x000A; Palm trees sway gently in the ocean breeze, and the rhythmic sound of waves lapping against the shore fills the air. Broken pieces of your boat litter the sand - a reminder of the storm that left you and your friend stranded here. Your friend lies nearby, injured and weak, groaning softly. Seashells and driftwood are scattered across the beach, and the endless blue sea stretches out to the horizon, teasing both danger and escape.&#x000A;&#x000A;You can see some sand, a compass and a shovel here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-9"/>
+    </children>
+  </item>
+  <item nodeId="node-9">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">Stranded pirate ship&#x000A;You approach a stranded pirate ship, its wooden hull splintered and weathered from years of neglect. Torn sails flap in the wind, and barnacles cling to the rotting timbers. Inside, the smell of salt and decay is strong, and scattered debris crunches under every step. Standing on the deck, a ghostly figure of the pirate captain glares at you with a furious, otherworldly intensity, his hollow eyes burning with anger as if daring you to touch anything on his ship. A locked chest sits ominously near the helm, its contents hidden, while stray wooden planks and remnants of past adventures litter the ship like forgotten memories.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-10"/>
+    </children>
+  </item>
+  <item nodeId="node-10">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">Stream&#x000A;A clear, bubbling stream winds through the area, its cool water sparkling in the sunlight. Smooth stones line the banks, and the gentle trickle of water soothes the surrounding shrubbery. Nearby, ripe berries grow along the edge, and the stream offers a refreshing drink for anyone in need.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-39">
+    <command xml:space="preserve">east</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-40"/>
+      <child nodeId="node-57"/>
+    </children>
+  </item>
+  <item nodeId="node-40">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Cove&#x000A;You step into a quiet, sheltered cove, where gentle waves lap against smooth, sun-bleached rocks. The sand here is softer, dotted with tiny pools reflecting the sky, and the scent of salt hangs heavily in the warm air. A narrow path leads back west to the beach, while dense greenery marks the way north toward the jungle. Amid the rocks and sand, a glass bottle glints in the sunlight, partially buried, and hints of buried treasure stir your curiosity. From here, you can gaze out at the endless ocean, its waves sparkling under the sun, offering both beauty and the distant promise of escape.&#x000A;&#x000A;You can see some message in a bottle and some coins here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-41"/>
+    </children>
+  </item>
+  <item nodeId="node-41">
+    <command xml:space="preserve">look west</command>
+    <result xml:space="preserve">You see nothing unexpected in that direction.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-42"/>
+    </children>
+  </item>
+  <item nodeId="node-42">
+    <command xml:space="preserve">look east</command>
+    <result xml:space="preserve">You see nothing unexpected in that direction.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-43"/>
+    </children>
+  </item>
+  <item nodeId="node-43">
+    <command xml:space="preserve">look north</command>
+    <result xml:space="preserve">You see nothing unexpected in that direction.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-44"/>
+    </children>
+  </item>
+  <item nodeId="node-44">
+    <command xml:space="preserve">north</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-45"/>
+    </children>
+  </item>
+  <item nodeId="node-45">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Jungle&#x000A;Thick, tangled foliage surrounds you, with towering trees and twisting vines creating a dense, shadowy canopy. The air is humid and filled with the sounds of chirping birds and rustling leaves.&#x000A;&#x000A;You can see some vines and a monkey here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-46"/>
+    </children>
+  </item>
+  <item nodeId="node-46">
+    <command xml:space="preserve">go south</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-57">
+    <command xml:space="preserve">take bottle</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-58"/>
+    </children>
+  </item>
+  <item nodeId="node-58">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-59"/>
+    </children>
+  </item>
+  <item nodeId="node-59">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-60"/>
+    </children>
+  </item>
+  <item nodeId="node-60">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-61"/>
+    </children>
+  </item>
+  <item nodeId="node-61">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-55">
+    <command xml:space="preserve">go east</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-56"/>
+    </children>
+  </item>
+  <item nodeId="node-56">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Cove&#x000A;You step into a quiet, sheltered cove, where gentle waves lap against smooth, sun-bleached rocks. The sand here is softer, dotted with tiny pools reflecting the sky, and the scent of salt hangs heavily in the warm air. A narrow path leads back west to the beach, while dense greenery marks the way north toward the jungle. Amid the rocks and sand, a glass bottle glints in the sunlight, partially buried, and hints of buried treasure stir your curiosity. From here, you can gaze out at the endless ocean, its waves sparkling under the sun, offering both beauty and the distant promise of escape.&#x000A;&#x000A;You can see some message in a bottle and some coins here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-47">
+    <command xml:space="preserve">go north</command>
+    <result xml:space="preserve">You can't go that way.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-48"/>
+    </children>
+  </item>
+  <item nodeId="node-48">
+    <command xml:space="preserve">try going south</command>
+    <result xml:space="preserve">That's not a verb I recognise.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-49"/>
+    </children>
+  </item>
+  <item nodeId="node-49">
+    <command xml:space="preserve">try south</command>
+    <result xml:space="preserve">That's not a verb I recognise.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-50"/>
+    </children>
+  </item>
+  <item nodeId="node-50">
+    <command xml:space="preserve">go south</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-51"/>
+    </children>
+  </item>
+  <item nodeId="node-51">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Ocean&#x000A;The endless ocean stretches before you. With a raft ready, you could set sail and finally leave this cursed island.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-52">
+    <command xml:space="preserve">go south</command>
+    <result xml:space="preserve">You don't have a way to leave yet. If only you could craft some sort of raft.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-53"/>
+    </children>
+  </item>
+  <item nodeId="node-53">
+    <command xml:space="preserve">go north</command>
+    <result xml:space="preserve">You can't go that way.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-54"/>
+    </children>
+  </item>
+  <item nodeId="node-54">
+    <command xml:space="preserve">go east</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-35">
+    <command xml:space="preserve">south</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-36"/>
+    </children>
+  </item>
+  <item nodeId="node-36">
+    <command xml:space="preserve">east</command>
+    <result xml:space="preserve">You can't go that way.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-37"/>
+    </children>
+  </item>
+  <item nodeId="node-37">
+    <command xml:space="preserve">north</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-38"/>
+    </children>
+  </item>
+  <item nodeId="node-38">
+    <command xml:space="preserve">east</command>
+    <result xml:space="preserve">&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-32">
+    <command xml:space="preserve">take sand</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-33"/>
+    </children>
+  </item>
+  <item nodeId="node-33">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">Stranded pirate ship&#x000A;You approach a stranded pirate ship, its wooden hull splintered and weathered from years of neglect. Torn sails flap in the wind, and barnacles cling to the rotting timbers. Inside, the smell of salt and decay is strong, and scattered debris crunches under every step. Standing on the deck, a ghostly figure of the pirate captain glares at you with a furious, otherworldly intensity, his hollow eyes burning with anger as if daring you to touch anything on his ship. A locked chest sits ominously near the helm, its contents hidden, while stray wooden planks and remnants of past adventures litter the ship like forgotten memories.&#x000A;&#x000A;You can see some wooden planks, some chest (closed) and a Ghost Pirate Captain here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-34"/>
+    </children>
+  </item>
+  <item nodeId="node-34">
+    <command xml:space="preserve">throw sand at captain</command>
+    <result xml:space="preserve">You throw some pocket sand at the ghostly apparition . It goes right through his translucent body. "Ay, ye bastard, what'd ya do that for?" The captain yells at you, being more annoyed than anything.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-11">
+    <command xml:space="preserve">take shovel</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-12"/>
+    </children>
+  </item>
+  <item nodeId="node-12">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">Cove&#x000A;You step into a quiet, sheltered cove, where gentle waves lap against smooth, sun-bleached rocks. The sand here is softer, dotted with tiny pools reflecting the sky, and the scent of salt hangs heavily in the warm air. A narrow path leads back west to the beach, while dense greenery marks the way north toward the jungle. Amid the rocks and sand, a glass bottle glints in the sunlight, partially buried, and hints of buried treasure stir your curiosity. From here, you can gaze out at the endless ocean, its waves sparkling under the sun, offering both beauty and the distant promise of escape.&#x000A;&#x000A;You can see some message in a bottle and some coins here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-13"/>
+    </children>
+  </item>
+  <item nodeId="node-13">
+    <command xml:space="preserve">take coins</command>
+    <result xml:space="preserve">Using your shovel, you dig into the sand and uncover the shiny coins. You can now take them.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-14"/>
+    </children>
+  </item>
+  <item nodeId="node-14">
+    <command xml:space="preserve">take coins</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-15">
+    <command xml:space="preserve">w</command>
+    <result xml:space="preserve">Stranded pirate ship&#x000A;You approach a stranded pirate ship, its wooden hull splintered and weathered from years of neglect. Torn sails flap in the wind, and barnacles cling to the rotting timbers. Inside, the smell of salt and decay is strong, and scattered debris crunches under every step. Standing on the deck, a ghostly figure of the pirate captain glares at you with a furious, otherworldly intensity, his hollow eyes burning with anger as if daring you to touch anything on his ship. A locked chest sits ominously near the helm, its contents hidden, while stray wooden planks and remnants of past adventures litter the ship like forgotten memories.&#x000A;&#x000A;You can see some wooden planks and some chest (closed) here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-16"/>
+    </children>
+  </item>
+  <item nodeId="node-16">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">Stream&#x000A;A clear, bubbling stream winds through the area, its cool water sparkling in the sunlight. Smooth stones line the banks, and the gentle trickle of water soothes the surrounding shrubbery. Nearby, ripe berries grow along the edge, and the stream offers a refreshing drink for anyone in need.&#x000A;&#x000A;You can see some berries here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-17"/>
+      <child nodeId="node-26"/>
+    </children>
+  </item>
+  <item nodeId="node-17">
+    <command xml:space="preserve">drink mug</command>
+    <result xml:space="preserve">There is no water left.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-18"/>
+    </children>
+  </item>
+  <item nodeId="node-18">
+    <command xml:space="preserve">fill mug</command>
+    <result xml:space="preserve">(from the travel mug)&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-19"/>
+    </children>
+  </item>
+  <item nodeId="node-19">
+    <command xml:space="preserve">drink mug</command>
+    <result xml:space="preserve">There is no water left.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-20"/>
+    </children>
+  </item>
+  <item nodeId="node-20">
+    <command xml:space="preserve">fill mug from water</command>
+    <result xml:space="preserve">You fill your travel mug with fresh stream water.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-21"/>
+    </children>
+  </item>
+  <item nodeId="node-21">
+    <command xml:space="preserve">fill mug from stream</command>
+    <result xml:space="preserve">You fill your travel mug with fresh stream water.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-22"/>
+    </children>
+  </item>
+  <item nodeId="node-22">
+    <command xml:space="preserve">drink mug</command>
+    <result xml:space="preserve">You drink some refreshing water from the mug.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-23"/>
+    </children>
+  </item>
+  <item nodeId="node-23">
+    <command xml:space="preserve">drink water</command>
+    <result xml:space="preserve">You cup your hands and drink from the stream. Refreshing!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-24"/>
+    </children>
+  </item>
+  <item nodeId="node-24">
+    <command xml:space="preserve">look around</command>
+    <result xml:space="preserve">You can't see any such thing.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-25"/>
+    </children>
+  </item>
+  <item nodeId="node-25">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Stream&#x000A;A clear, bubbling stream winds through the area, its cool water sparkling in the sunlight. Smooth stones line the banks, and the gentle trickle of water soothes the surrounding shrubbery. Nearby, ripe berries grow along the edge, and the stream offers a refreshing drink for anyone in need.&#x000A;&#x000A;You can see some berries here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-26">
+    <command xml:space="preserve">fill the mug from stream</command>
+    <result xml:space="preserve">You fill your travel mug with fresh stream water.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-27"/>
+    </children>
+  </item>
+  <item nodeId="node-27">
+    <command xml:space="preserve">drink mug</command>
+    <result xml:space="preserve">You drink some refreshing water from the mug.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-28"/>
+    </children>
+  </item>
+  <item nodeId="node-28">
+    <command xml:space="preserve">mug</command>
+    <result xml:space="preserve">That's not a verb I recognise.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-29"/>
+    </children>
+  </item>
+  <item nodeId="node-29">
+    <command xml:space="preserve">check mug</command>
+    <result xml:space="preserve">A sturdy metal mug. You are surprised it's still on your person after the wreck.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-30"/>
+    </children>
+  </item>
+  <item nodeId="node-30">
+    <command xml:space="preserve">drink mug</command>
+    <result xml:space="preserve">You drink some refreshing water from the mug.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-31"/>
+    </children>
+  </item>
+  <item nodeId="node-31">
+    <command xml:space="preserve">drink mug</command>
+    <result xml:space="preserve">You drink some refreshing water from the mug.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+</Skein>
